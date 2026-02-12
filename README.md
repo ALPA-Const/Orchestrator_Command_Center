@@ -554,6 +554,27 @@ See [ROADMAP.md](./ROADMAP.md) for detailed timeline and features.
 
 ---
 
+## 🏆 Competitive Analysis
+
+Archon Orchestrator stands among elite pipeline and orchestration platforms on GitHub. We've analyzed the top pipeline applications to understand industry best practices and our competitive positioning:
+
+- **[ELITE_PIPELINES.md](./ELITE_PIPELINES.md)** - Comprehensive analysis of top GitHub pipeline apps
+  - **Harness** (33.8K ⭐) - Enterprise CI/CD platform
+  - **Prefect** (21.6K ⭐) - Data pipeline orchestration
+  - **Kubescape** (11.2K ⭐) - Kubernetes security for CI/CD
+  - **Dagu** (3K ⭐) - Lightweight AI workflow engine
+
+**What makes Archon unique:**
+- Purpose-built for AI agent orchestration (not generic pipelines)
+- Multi-agent coordination with governance
+- Integrated cost management for LLMs
+- Agent training and optimization
+- Enterprise-grade compliance
+
+See [ELITE_PIPELINES.md](./ELITE_PIPELINES.md) for detailed comparison and integration recommendations.
+
+---
+
 ## 🙏 Acknowledgments
 
 - Built with [Base44](https://base44.com)
