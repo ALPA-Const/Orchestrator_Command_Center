@@ -123,6 +123,13 @@ This index provides quick access to all documentation resources for the Archon O
   - Context-engineered prompts
   - Integration roadmap
 
+- **[ELITE_PIPELINES.md](./ELITE_PIPELINES.md)** - Elite Pipeline Applications Analysis
+  - Top GitHub pipeline applications
+  - Comparative analysis (Harness, Prefect, Kubescape, Dagu)
+  - Integration opportunities
+  - Competitive positioning
+  - Enhancement recommendations
+
 ---
 
 ## 📚 Detailed Technical Docs
@@ -179,7 +186,7 @@ This index provides quick access to all documentation resources for the Archon O
 | **React Components** | 334 |
 | **Pages/Routes** | 46 |
 | **Backend Functions** | 50+ |
-| **Documentation Files** | 20+ |
+| **Documentation Files** | 21+ |
 | **Total Documentation** | ~200 pages |
 
 ---
@@ -215,6 +222,7 @@ This index provides quick access to all documentation resources for the Archon O
 2. [ROADMAP.md](./ROADMAP.md) - Feature roadmap
 3. [KNOWN_ISSUES.md](./KNOWN_ISSUES.md) - Current limitations
 4. [RECOMMENDATIONS.md](./RECOMMENDATIONS.md) - Best practices
+5. [ELITE_PIPELINES.md](./ELITE_PIPELINES.md) - Elite pipeline analysis & competitive landscape
 
 ### For Security/Compliance
 
